@@ -1,0 +1,213 @@
+.firstSection {
+    background-image: url(../../public/Utilities/IMG/demobackground.png);
+    background-size: cover;
+    padding: 30px 20px 180px 20px;
+    color: white;
+}
+
+.logo {
+    height: 40px;
+}
+
+.firstSectionMainDiv {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 100px;
+}
+
+.firstSectionh4 {
+    color: white;
+}
+
+.firstSectionh1 {
+    font-weight: lighter;
+    color: white;
+    font-size: 54px;
+}
+
+.subdiv1 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.subdivs1 {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 10px;
+}
+.subdivs1 p {
+    color: white;
+    font-size: 28px;
+}
+
+.subdivs2 {
+    display: flex;
+    flex-direction: column;
+    color: white;
+    gap: 10px;
+    
+}
+
+.subdivs2 p {
+    font-family: Raleway;
+    font-size: 18px;
+}
+
+.checklist {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+.checklist p {
+    color: white;
+    margin-top: -3px;
+}
+
+.calendar {
+    margin-top: 40px;
+}
+
+.secondSection {
+    background-color: #ffdade;
+    margin: 80px 60px;
+    border-radius: 16px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 10px 40px 0px 40px;
+    gap: 30px;
+}
+
+.man {
+    height: 700px;
+    display: block;
+}
+
+.secondSectiondiv {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 200px;
+}
+
+.secondSectiondiv p {
+    font-size: 28px;
+}
+
+.secondSectiondiv h4 {
+    font-weight: 900;
+}
+
+.section4{
+    margin-top: -120px;
+}
+
+.faqsection {
+    background-color: rgb(246, 255, 255);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 150px 0px;
+    gap: 40px;
+}
+
+.faqsectionp1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+.h44 {
+    margin: 0;
+}
+
+.button {
+    margin-top: 10px;
+    /* margin-bottom: 50px; */
+}
+
+@media (max-width: 450px) {
+    
+    .logo {
+            height: 45px;
+        }
+
+    .firstSection {
+        padding: 15px 15px 100px 15px;
+    }
+
+    .firstSectionMainDiv {
+        display: flex;
+        
+        margin-top: 50px;
+        flex-direction: column;
+    }
+
+    .firstSectionh4 {
+       font-size: 14px;     
+    }
+
+    .subdivs1 p {
+        font-size: 22px;
+        color: white;
+    }
+
+    .waveline {
+        width: 100%;
+    }
+
+    .checklist p {
+        font-size: 16px;
+    }
+
+    .subdivs2 {
+        gap: 15px;
+    }
+
+.secondSection {
+    
+    margin: 80px 20px;
+    border-radius: 16px;
+    display: flex;
+    padding: 10px 40px 0px 40px;
+    gap: 0px;
+    overflow: hidden;
+}
+.man {
+    height: 400px;
+    
+}
+
+.mancontainer {
+    margin-left: -170px;
+    margin-top: 280px;
+}
+
+.faqcontainer {
+    width: 100%;
+}
+
+.secondSectiondiv {
+    gap: 20px;
+    margin-top: 50px;
+    margin-left: -110px;
+}
+
+.faqsection {
+    
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+    gap: 40px;
+}
+
+.faqsectionp1 {
+    font-size: 24px;
+   
+}
+
+
+}

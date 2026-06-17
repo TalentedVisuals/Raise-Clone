@@ -1,0 +1,72 @@
+.firstSection {
+    display: flex;
+    justify-content: space-between;
+    background-image: url(/Utilities/IMG/Pink\ Background.png);
+    background-size: cover; 
+    background-repeat: no-repeat;
+    padding: 0px 120px 0px 40px;
+}
+
+.secondSection {
+    padding: 100px 40px;
+    background-image: url(/Utilities/IMG/Light\ Background.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.whiteDiv {
+    display: flex;
+    background-color: white;
+}
+
+.secondImg {
+    width: 80%;
+}
+
+.firstSectionImg {
+    display: block;
+}
+
+.tranpDiv {
+    display: flex;
+    justify-content: space-between;
+}
+
+@media (max-width: 450px) {
+    .firstSection {
+        flex-direction: column;
+        background-position: center;
+        gap: 10px;
+        padding: 10px 50px;
+    }
+
+    .firstSectionImg {
+        height: 500px;
+    }
+
+    .secondSection {
+        gap: 50px;
+        padding: 80px 20px;
+    }
+
+    .whiteDiv {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .secondImg {
+        width: 100%;
+    }
+
+    .tranpDiv {
+        flex-direction: column-reverse;
+    }
+
+    .thumbnail {
+       width: 100%;
+       border-radius: 16px;
+    }
+}

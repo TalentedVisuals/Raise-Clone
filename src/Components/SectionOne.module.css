@@ -1,0 +1,109 @@
+.firstSection {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-image: url("/Utilities/IMG/Untitled design (25).png");
+    background-size: cover;
+    gap: 100px;
+    padding-left: 20px;
+}
+
+.firstSectionImg {
+    height: 500px;
+    width: 600px;
+    display: block;
+}
+
+.firstSectionHeaderText {
+    font-size: 58px;
+    margin-top: 150px;
+}
+
+.firstSectionParagraphText {
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.mobileButton {
+    display: none;
+    
+}
+
+.desktopText {
+    display: inline;
+}
+
+.mobileText {
+    display: none;
+}
+
+
+
+@media (max-width: 450px) {
+    .firstSection {
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+        background-size: cover;
+        background-repeat: no-repeat;
+        gap: 15px;
+       
+    }
+
+    .firstSectionImg {
+        width: 90%;
+        height: 300px;
+        max-width: 400px; 
+       
+        
+    }
+
+    .mobileButton {
+        padding: 22px 32px;
+        border-radius: 32px;
+        border: none;
+        font-weight: 900;
+        background-color: #084243;
+        border: none;
+        color: #fff;
+        display: block;
+        margin-top: 20px;
+    }
+
+    .mobileButton:hover {
+        background-color: #fff;
+        border: #084243 1px solid;
+        color: #084243;
+    }
+
+        .firstSectionHeaderText {
+            font-size: 44px;
+            margin: 0;
+            font-weight: lighter;
+        }
+
+        .firstDiv {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            padding-left: 30px;
+            padding-top: 30px;
+        }
+        .desktopText {
+            display: none;
+        }
+    
+        .mobileText {
+            display: inline;
+        }
+        .firstSectionParagraphText {
+            font-size: 16px;
+            margin-top: 0px;
+            font-weight: lighter;
+        }
+
+        .imgDiv {
+            display: flex;
+            justify-content: flex-end;
+        }
+  
+}

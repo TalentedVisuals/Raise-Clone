@@ -1,0 +1,138 @@
+.sixthsection {
+    display: flex;
+    flex-direction: column;
+    padding: 60px 40px;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+}
+
+.sixthsectionmaintext {
+    font-weight: bold;
+}
+
+.sixthsectionfirstdiv {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.sixthsectionh1 {
+    font-weight: 400;
+    font-size: 32px;
+    margin-top: 20px;
+}
+
+.sixthsectionmaindiv {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.sixthsectionsubdiv {
+    display: flex;
+    overflow: hidden;
+    width: 100%;
+    gap: 20px;
+}
+
+.sixthsectionsubdivs {
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 8px;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    text-align: center;
+}
+
+.goat {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    padding: 30px;
+    background-color: #f8f8f8;
+}
+
+.sixthsectionsubdivs:hover {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transform: translateY(-5px);
+}
+
+.sixthsectionimg {
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.sixthsectiontitle {
+    font-size: 28px;
+    font-weight: lighter;
+    
+}
+
+.sixthsectiondesc {
+    font-size: 16px;
+    font-weight: 300;
+    font-family: Raleway;
+    margin-bottom: 10px;
+    
+}
+
+.sixth-section-btn {
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: #084243;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.sixth-section-btn:hover {
+    background-color: #062f2f;
+}
+
+.slidercontainer {
+    position: relative;
+    width: 100%;
+    height: 4px;
+    margin-top: 10px;
+}
+
+.slidertrack {
+    width: 100%;
+    height: 100%;
+    background-color: #f7f7f7;
+    border-radius: 10px;
+}
+
+.sliderfill {
+    height: 4px;
+    background-color: #084243;
+    border-radius: 12px;
+    
+}
+
+.roundbtndiv {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+.roundbtn {
+    height: 45px;
+    width: 45px;
+    border-radius: 50%;
+    border: none;
+    background-color: #fff;
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+.roundbtn:hover {
+    background-color: #084243;
+    color: #fff;
+}
